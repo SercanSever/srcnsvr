@@ -1,0 +1,9 @@
+[
+  { "id": 1, "created_at": "2025-01-31T19:54:25.724075+00:00", "brand": "LG", "model": "Ultrawide 34WL50S-b 34''", "image_url": "/workspace/lg-ultrawide.png", "order": 1 },
+  { "id": 2, "created_at": "2025-01-31T22:12:02.589949+00:00", "brand": "Logitech", "model": "Mx Vertical", "image_url": "/workspace/mx-vertical.png", "order": 2 },
+  { "id": 3, "created_at": "2025-01-31T22:13:34.437107+00:00", "brand": "Logitech", "model": "Pop Keys Blast", "image_url": "/workspace/pop-keys.png", "order": 3 },
+  { "id": 4, "created_at": "2025-01-31T22:14:12.568709+00:00", "brand": "Apple", "model": "MacBook Air M3 16GB", "image_url": "/workspace/macbook-air-m3.png", "order": 4 },
+  { "id": 5, "created_at": "2025-01-31T22:17:32.423428+00:00", "brand": "Tuneex", "model": "Metal Black", "image_url": "/workspace/tuneex.png", "order": 5 },
+  { "id": 6, "created_at": "2025-01-31T22:18:00.238442+00:00", "brand": "UpFit", "model": "Hammock", "image_url": "/workspace/upfit.png", "order": 6 },
+  { "id": 7, "created_at": "2025-01-31T22:21:26.573569+00:00", "brand": "OPPO", "model": "Enco Buds", "image_url": "/workspace/enco-buds.png", "order": 7 }
+]

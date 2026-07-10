@@ -1,9 +1,10 @@
-import { get } from "../base-repository";
+import workspace from "../content/workspace.json";
+import workspaceList from "../content/workspace-list.json";
 
 export const getWorkspaceContent = async () => {
-  return await get("workspace");
+  return workspace;
 };
 
 export const getWorkspaceList = async () => {
-  return await get("workspace_list", "order", "ascending", true);
+  return workspaceList;
 };

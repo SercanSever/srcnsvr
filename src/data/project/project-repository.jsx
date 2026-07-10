@@ -1,9 +1,10 @@
-import { get } from "../base-repository";
+import project from "../content/project.json";
+import projectList from "../content/project-list.json";
 
 export const getProjectContent = async () => {
-  return await get("project");
+  return project;
 };
 
 export const getProjectList = async () => {
-  return await get("project_list", "order", "ascending", true);
+  return projectList;
 };

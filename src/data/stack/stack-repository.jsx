@@ -1,13 +1,10 @@
-import { get } from "../base-repository";
+import stack from "../content/stack.json";
+import stackList from "../content/stack-list.json";
 
 export const getStackContent = async () => {
-  return await get("stack");
+  return stack;
 };
 
 export const getStackList = async () => {
-  return await get("stack_list");
-};
-
-export const getCategoryList = async () => {
-  return await get("category", "order", "ascending", true);
+  return stackList;
 };

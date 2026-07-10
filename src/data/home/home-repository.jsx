@@ -1,13 +1,14 @@
-import { get, getColumn } from "../base-repository";
+import readme from "../content/readme.json";
+import experience from "../content/experience.json";
 
 export const getProfilePhoto = async () => {
-  return await getColumn("readme", "avatar_url");
+  return readme.map(({ avatar_url }) => ({ avatar_url }));
 };
 
 export const getReadMeContent = async () => {
-  return await get("readme");
+  return readme;
 };
 
 export const getExperienceContent = async () => {
-  return await get("experience", "order", "ascending", true);
+  return experience;
 };

@@ -54,7 +54,7 @@ const Workspace = () => {
                   <p className="model">{item.model}</p>
                 </div>
                 <div className="image">
-                  <img src={item.image_url} alt="" />
+                  <img src={item.image_url} alt={`${item.brand} ${item.model}`} loading="lazy" />
                 </div>
               </div>
               <div className="underline"></div>

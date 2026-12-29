@@ -142,7 +142,6 @@ body.no-scroll {
 button {
   cursor: pointer;
   border: 1px solid var(--color-primary);
-  outline: none;
   background-color: var(--color-bg);
   color: var(--color-secondary);
   transition: color 0.5s ease;
@@ -196,21 +195,21 @@ span {
   background-color: var(--color-secondary);
 }
 
-@media (min-width: 320px) {
-  .container {
-    max-width: 320px;
-  }
+:focus-visible {
+  outline: 2px solid var(--hg-orange);
+  outline-offset: 4px;
+  border-radius: var(--border-radius-1);
 }
 
-@media (min-width: 480px) {
-  .container {
-    max-width: 480px;
-  }
+.theme:focus-visible {
+  border-radius: var(--border-radius-4);
 }
 
-@media (min-width: 748px) {
-  .container {
-    max-width: 748px;
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
   }
 }
 

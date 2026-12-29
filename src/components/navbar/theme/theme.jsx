@@ -5,7 +5,12 @@ const Theme = () => {
   const { currentThemeName, changeTheme } = useThemeStore();
 
   return (
-    <div className="theme" onClick={() => changeTheme()}>
+    <button
+      type="button"
+      className="theme"
+      onClick={changeTheme}
+      aria-label={`Change theme (current: ${currentThemeName})`}
+    >
       {currentThemeName === "light" ? (
         <div className="light">
           <svg
@@ -56,7 +61,7 @@ const Theme = () => {
           </svg>
         </div>
       ) : null}
-    </div>
+    </button>
   );
 };
 

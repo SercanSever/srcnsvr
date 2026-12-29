@@ -6,8 +6,8 @@ import { Readable } from 'stream';
 const links = [
   { url: '/', changefreq: 'daily', priority: 1 },
   { url: '/projects', changefreq: 'weekly', priority: 0.8 },
-  { url: '/about', changefreq: 'monthly', priority: 0.7 },
-  { url: '/contact', changefreq: 'monthly', priority: 0.7 },
+  { url: '/stack', changefreq: 'monthly', priority: 0.7 },
+  { url: '/workspace', changefreq: 'monthly', priority: 0.7 },
 ];
 
 const dynamicPages = []; 

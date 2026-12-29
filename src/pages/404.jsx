@@ -14,7 +14,7 @@ const NotFound = () => {
         author="Sercan Sever"
       />
       
-      <main className="not-found-container">
+      <div className="not-found-container">
         <h1 className="not-found-title">404 - Page Not Found</h1>
         <p className="not-found-description">
           The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.
@@ -25,7 +25,7 @@ const NotFound = () => {
         >
           Return to Homepage
         </Link>
-      </main>
+      </div>
     </>
   );
 };

@@ -18,14 +18,15 @@ const Navbar = () => {
     <nav className={`navbar ${!isScrolled && isHomePage ? "sticky" : ""}`}>
       <Logo />
       <Navlinks />
-      <div
+      <button
+        type="button"
         ref={menuOpenRef}
         className="menu"
-        disabled={isOpen ? true : false}
+        aria-expanded={isOpen}
         onClick={toggleNav}
       >
         Menu
-      </div>
+      </button>
       <Theme />
     </nav>
   );

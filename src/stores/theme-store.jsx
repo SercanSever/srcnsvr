@@ -4,8 +4,14 @@ import { create } from "zustand";
 const getSystemTheme = () =>
   window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
 
+// "system" seçiliyken kayıtlı tema yerine işletim sistemi teması kullanılır
+const getInitialTheme = () => {
+  const mode = localStorage.getItem("switch");
+  return mode === "light" || mode === "dark" ? mode : getSystemTheme();
+};
+
 export const useThemeStore = create((set) => ({
-  currentTheme: localStorage.getItem("theme") || getSystemTheme(),
+  currentTheme: getInitialTheme(),
   currentThemeName: localStorage.getItem("switch") || "system",
   changeTheme: () => {
     set((state) => {
@@ -39,3 +45,11 @@ export const useThemeStore = create((set) => ({
     });
   },
 }));
+
+window
+  .matchMedia("(prefers-color-scheme: dark)")
+  .addEventListener("change", () => {
+    if (useThemeStore.getState().currentThemeName === "system") {
+      useThemeStore.setState({ currentTheme: getSystemTheme() });
+    }
+  });

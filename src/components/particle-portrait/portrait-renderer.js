@@ -2,6 +2,7 @@ const SIZE = 80; // portrait size, css px
 const STAGE = 220; // canvas size, leaves room for scattered particles
 const GRID = SIZE; // one particle per css px keeps the grid free of moire
 const RADIUS = 26; // pointer influence, css px
+const REACH = SIZE / 2 + 20; // the portrait ignores the pointer beyond this
 const STEP = 1000 / 60;
 
 const VERTEX = `
@@ -175,12 +176,15 @@ export const createPortrait = (wrapper, src) => {
 
   const handlePointer = (event) => {
     const rect = wrapper.getBoundingClientRect();
-    if (rect.bottom < 0) return;
     pointer.x = event.clientX - rect.left - rect.width / 2;
     pointer.y = event.clientY - rect.top - rect.height / 2;
-    pointer.active = Math.hypot(pointer.x, pointer.y) < SIZE / 2 + RADIUS;
-    tilt.targetX = Math.max(-1, Math.min(1, pointer.x / 400)) * 0.3;
-    tilt.targetY = Math.max(-1, Math.min(1, pointer.y / 400)) * -0.25;
+    if (Math.hypot(pointer.x, pointer.y) > REACH) {
+      if (pointer.active) release();
+      return;
+    }
+    pointer.active = true;
+    tilt.targetX = (pointer.x / REACH) * 0.3;
+    tilt.targetY = (pointer.y / REACH) * -0.25;
     wake();
   };
 

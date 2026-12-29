@@ -13,8 +13,6 @@ const IMAGE_EXTENSIONS = [".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"];
 
 const IMAGE_DIRECTORIES = [
   join(__dirname, "../public"),
-  join(__dirname, "../src/assets"),
-  join(__dirname, "../public"),
 ];
 
 function findImages(dir) {

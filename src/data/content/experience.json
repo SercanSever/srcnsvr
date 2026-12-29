@@ -1,12 +1,22 @@
 [
   {
+    "id": 4,
+    "created_at": "2026-12-29T00:00:00+00:00",
+    "name": "Full Stack Developer",
+    "company": "Kopilot",
+    "url": "https://kopilotrehberlik.com/",
+    "info": "Developing the LGS web and mobile apps with React and React Native for Kopilot, an education platform offering coaching and guidance to students preparing for Turkey's national exams (LGS & YKS).",
+    "year": "Jun 2026 - Present",
+    "order": 1
+  },
+  {
     "id": 1,
     "created_at": "2025-08-08T09:19:24+00:00",
     "name": "Full Stack Developer",
     "company": "Crema - Creative Management",
     "info": "Designed and developed real-time, data-driven investment and banking platforms using MQTT, C#,\n.NET Core, and MS SQL. Integrated responsive UIs with React and ensured efficient deployment via\nCI/CD pipelines in Azure DevOps. Maintained Umbraco CMS and intranet applications with a focus on\nreliability and performance. Delivered robust APIs enabling seamless system interoperability and data\nexchange.",
-    "year": "Feb 2022 - Present",
-    "order": 1
+    "year": "Feb 2022 - Jun 2026",
+    "order": 2
   },
   {
     "id": 2,
@@ -15,7 +25,7 @@
     "company": "alkapıda",
     "info": "Developed and maintained e-commerce platforms with full-stack focus. Built secure .NET Core Web\nAPIs for efficient system integration and high performance. Delivered responsive UIs using JavaScript,\njQuery, HTML, and CSS. Implemented a custom product management tool to streamline inventory and\nproduct uploads via RESTful APIs.",
     "year": "Sep 2021 - Feb 2022",
-    "order": 2
+    "order": 3
   },
   {
     "id": 3,
@@ -24,6 +34,6 @@
     "company": "Freelance",
     "info": "Worked on various freelance projects, developing web applications, APIs, and CMS solutions using .NET Core, React, and related technologies, delivering tailored solutions for clients across different industries.",
     "year": "Aug 2019 - Sep 2020",
-    "order": 3
+    "order": 4
   }
 ]

@@ -9,6 +9,7 @@
   cursor: pointer;
   transition: transform 0.1s ease;
   min-width: 50px;
+  color: var(--color-primary);
 
   &:active {
     transform: scale(0.9);

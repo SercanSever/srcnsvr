@@ -21,7 +21,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/generate-sitemap.js && node --experimental-modules scripts/generate-image-sitemap.js",
+    "build": "node scripts/generate-sitemap.js && node scripts/generate-image-sitemap.js && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "start": "vite preview",

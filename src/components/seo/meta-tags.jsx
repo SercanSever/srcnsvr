@@ -35,8 +35,8 @@ const MetaTags = ({
 
       <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
       <meta name="format-detection" content="telephone=no" />
-      <meta name="theme-color" content="#020202" media="(prefers-color-scheme: light)" />
-      <meta name="theme-color" content="#e6e6e6" media="(prefers-color-scheme: dark)" />
+      <meta name="theme-color" content="#f8f8f8" media="(prefers-color-scheme: light)" />
+      <meta name="theme-color" content="#27272a" media="(prefers-color-scheme: dark)" />
 
       {schemaMarkup && (
         <script type="application/ld+json">

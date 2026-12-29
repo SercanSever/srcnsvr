@@ -27,7 +27,14 @@ const ExperienceList = () => {
             <div className="experienceItem">
               <div className="text">
                 <p className="title">
-                  {experience.name} <span>at</span> {experience.company}
+                  {experience.name} <span>at</span>{" "}
+                  {experience.url ? (
+                    <a href={experience.url} target="_blank" rel="noreferrer">
+                      {experience.company}
+                    </a>
+                  ) : (
+                    experience.company
+                  )}
                 </p>
                 <p className="info">{experience.info}</p>
               </div>

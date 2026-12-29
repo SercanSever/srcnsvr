@@ -15,7 +15,8 @@
 
   .menu {
     border: none;
-    outline: none;
+    font: inherit;
+    color: var(--color-primary);
     margin-left: auto;
     background-color: transparent;
     padding-right: var(--padding-6);

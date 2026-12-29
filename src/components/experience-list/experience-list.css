@@ -35,6 +35,14 @@
         font-weight: var(--font-weight-4);
         color: var(--color-primary);
 
+        a {
+          color: inherit;
+
+          &:hover {
+            color: var(--hg-orange);
+          }
+        }
+
         span {
           font-size: var(--font-size-lg);
           font-weight: var(--font-weight-4);

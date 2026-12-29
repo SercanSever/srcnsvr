@@ -81,7 +81,7 @@ const Stack = () => {
           <div className="cardList">
             {stackList.map((item) => (
               <div className="polaroid" key={item.id}>
-                <img src={item.imageUrl} alt="" className="icon" />
+                <img src={item.imageUrl} alt={item.name} loading="lazy" className="icon" />
                 <Link to={item.url} className="cardTitle" target="_blank">
                   {item.name}
                 </Link>
